@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data Nahkoda</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+
+<h2>SIJAKA</h2>
+
+<ul>
+
+<li><a href="admin.html">🏠 Dashboard</a></li>
+<li><a href="data-bos.html">👨‍💼 Data Bos</a></li>
+<li><a href="data-nahkoda.html">🚤 Data Nahkoda</a></li>
+<li><a href="../index.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="content">
+
+<h2>Data Nahkoda</h2>
+
+<button id="btnTambah">
+
++ Tambah Nahkoda
+
+</button>
+
+<br><br>
+
+<!-- FORM TAMBAH -->
+
+<div id="formNahkoda" style="display:none;">
+
+<input
+type="text"
+id="namaNahkoda"
+placeholder="Nama Nahkoda">
+
+<br><br>
+
+<input
+type="text"
+id="usernameNahkoda"
+placeholder="Username">
+
+<br><br>
+
+<input
+type="password"
+id="passwordNahkoda"
+placeholder="Password">
+
+<br><br>
+
+<button onclick="simpanNahkoda()">
+
+Simpan
+
+</button>
+
+<button onclick="tutupForm()">
+
+Batal
+
+</button>
+
+</div>
+
+<br>
+
+<input
+type="text"
+id="cariNahkoda"
+placeholder="Cari Nama Nahkoda..."
+onkeyup="cariNahkoda()">
+
+<br><br>
+
+<table id="tabelNahkoda">
+
+<thead>
+
+<tr>
+
+<th>No</th>
+<th>Nama</th>
+<th>Username</th>
+<th>Password</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/data-nahkoda.js"></script>
+
+</body>
+
+</html>

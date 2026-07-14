@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Nahkoda</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+
+<h2>SIJAKA</h2>
+
+<ul>
+
+<li><a href="#">🏠 Dashboard</a></li>
+
+<li><a href="#">📅 Kelola Jadwal</a></li>
+
+<li><a href="../index.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="content">
+
+<div class="topbar">
+
+<div class="logo-header">
+
+<img src="../images/logo.png" alt="Logo SIJAKA">
+
+<div>
+
+<h2>Dashboard Nahkoda</h2>
+
+<h3 id="namaBos"></h3>
+
+</div>
+
+</div>
+
+</div>
+
+<h2>Kelola Jadwal</h2>
+
+<form id="jadwalForm">
+
+<label>Hari / Tanggal</label>
+
+<input
+type="date"
+id="tanggal"
+required>
+
+<label>Jam Keberangkatan</label>
+
+<input
+type="time"
+id="jam"
+required>
+
+<label>Asal</label>
+
+<select id="asal">
+
+<option>Kapota</option>
+<option>Wanci</option>
+
+</select>
+
+<label>Tujuan</label>
+
+<input
+type="text"
+id="tujuan"
+readonly>
+
+<label>Nahkoda</label>
+
+<select id="nahkoda">
+
+<option>La Ane</option>
+<option>Bapak Efan</option>
+<option>Bapak Imu</option>
+<option>Bapak Azril</option>
+<option>Bapak Yani</option>
+<option>Bapak Amira</option>
+<option>Kaimudin</option>
+<option>Bapak Ima</option>
+<option>La Romi</option>
+<option>Bapak Sasa</option>
+<option>Bapak Wali</option>
+<option>Bapak Fito</option>
+<option>Bapak Bela</option>
+<option>Bapak Tejo</option>
+<option>Bapak Zahra</option>
+<option>Bapak Citra</option>
+<option>Bapak Ane</option>
+<option>Pdi</option>
+
+</select>
+
+<label>Status</label>
+
+<select id="status">
+
+<option>Siap Berangkat</option>
+<option>Berangkat</option>
+<option>Tertunda</option>
+<option>Dibatalkan</option>
+
+</select>
+
+<button type="submit">
+
+SIMPAN PERUBAHAN
+
+</button>
+
+</form>
+
+<h2>Data Jadwal</h2>
+
+<table id="tabelJadwal">
+
+<thead>
+
+<tr>
+
+<th>Hari/Tanggal</th>
+<th>Jam</th>
+<th>Asal</th>
+<th>Tujuan</th>
+<th>Nahkoda</th>
+<th>Status</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="../JS/data.js"></script>
+<script src="../JS/nahkoda.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jadwal Keberangkatan</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="content">
+
+        <div class="topbar">
+
+            <div class="logo-header">
+
+                <img src="../images/logo.png" alt="Logo SIJAKA">
+
+                <div>
+
+                    <h2>Jadwal Keberangkatan Jonson Kapota</h2>
+
+                    <p>Informasi Jadwal untuk Penumpang</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="warning">
+    ⚠️ <strong>Perhatian:</strong> Jadwal keberangkatan dapat berubah sewaktu-waktu sesuai dengan kondisi cuaca, kendala operasional, dan jumlah penumpang.
+</div>
+
+<br>
+
+        <h3>Cari Jadwal</h3>
+
+<div class="filter">
+
+<label>Tanggal</label>
+
+<input type="date" id="filterTanggal">
+
+<label>Asal</label>
+
+<select id="filterAsal">
+
+<option value="">Semua</option>
+<option value="Kapota">Kapota</option>
+<option value="Wanci">Wanci</option>
+
+</select>
+
+<button id="btnCari">
+🔍 Cari
+</button>
+
+<button id="btnReset">
+↺ Reset
+</button>
+
+</div>
+
+<br>
+
+        <table id="tabelPenumpang">
+
+            <thead>
+
+                <tr>
+
+                    <th>Tanggal</th>
+                    <th>Jam</th>
+                    <th>Asal</th>
+                    <th>Tujuan</th>
+                    <th>Nahkoda</th>
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <button onclick="window.location.href='../index.html'">
+
+            ← Kembali
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="../JS/penumpang.js"></script>
+
+</body>
+
+</html>

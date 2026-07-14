@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Data Bos</title>
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+
+<h2>SIJAKA</h2>
+
+<ul>
+
+<li><a href="admin.html">🏠 Dashboard</a></li>
+
+<li><a href="data-bos.html">👨‍💼 Data Bos</a></li>
+
+<li><a href="data-nahkoda.html">🚤 Data Nahkoda</a></li>
+
+<li><a href="../index.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="content">
+
+<h2>Data Bos</h2>
+
+<button id="btnTambah">
+
++ Tambah Bos
+<br><br>
+
+<input
+type="text"
+id="cariBos"
+placeholder="Cari Nama Bos..."
+onkeyup="cariBos()">
+
+<div id="formBos" class="form-popup" style="display:none;">
+
+    <h3>Tambah Data Bos</h3>
+
+    <input type="text" id="namaBos" placeholder="Nama">
+
+    <input type="text" id="usernameBos" placeholder="Username">
+
+    <input type="text" id="passwordBos" placeholder="Password">
+
+    <br><br>
+
+    <button onclick="simpanBos()">Simpan</button>
+
+    <button onclick="tutupForm()">Batal</button>
+
+</div>
+
+</button>
+
+<br><br>
+
+<table id="tabelBos">
+
+<thead>
+
+<tr>
+
+<th>No</th>
+
+<th>Nama</th>
+
+<th>Username</th>
+
+<th>Password</th>
+
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/data-bos.js"></script>
+
+</body>
+
+</html>
